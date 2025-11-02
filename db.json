@@ -1,0 +1,53 @@
+{
+  "products": [
+    {
+      "id": "2",
+      "imageUrl": "img_url_samsung",
+      "name": "Samsung",
+      "count": 25,
+      "size": {
+        "width": 200,
+        "height": 200
+      },
+      "weight": "200g",
+      "comments": []
+    },
+    {
+      "id": "3",
+      "imageUrl": "img_url_xiomi",
+      "name": "Xiomi",
+      "count": 6,
+      "size": {
+        "width": 200,
+        "height": 200
+      },
+      "weight": "200g",
+      "comments": []
+    },
+    {
+      "id": "4",
+      "imageUrl": "img_url_pixel",
+      "name": "Pixel",
+      "count": 3,
+      "size": {
+        "width": 200,
+        "height": 200
+      },
+      "weight": "200g",
+      "comments": []
+    },
+    {
+      "name": "Iphone",
+      "imageUrl": "http://img_url_iphone.com",
+      "count": 14,
+      "size": {
+        "width": 100,
+        "height": 200
+      },
+      "weight": "200g",
+      "comments": [],
+      "id": "4a34"
+    }
+  ],
+  "comments": []
+}
