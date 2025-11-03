@@ -11,3 +11,8 @@ export const productAPI = {
   delete: (id) =>
     axios.delete(`${API_URL}/products/${id}`).then((res) => res.data.id),
 };
+
+export const commentAPI = {
+  getAll: (id) =>
+    axios.get(`${API_URL}/products/${id}`).then((res) => res.data.comments),
+};

@@ -1,6 +1,25 @@
 {
   "products": [
     {
+      "id": "1",
+      "name": "Iphone",
+      "imageUrl": "img_url_iphone",
+      "count": 14,
+      "size": {
+        "width": 200,
+        "height": 200
+      },
+      "weight": "200g",
+      "comments": [
+        {
+          "id": 3,
+          "productId": 1,
+          "description": "some text here",
+          "date": "14:00 22.08.2021"
+        }
+      ]
+    },
+    {
       "id": "2",
       "imageUrl": "img_url_samsung",
       "name": "Samsung",
@@ -37,17 +56,16 @@
       "comments": []
     },
     {
-      "name": "Iphone",
-      "imageUrl": "http://img_url_iphone.com",
-      "count": 14,
+      "id": "a27a",
+      "name": "New phone",
+      "imageUrl": "img_url_new_phone",
+      "count": 100,
       "size": {
-        "width": 100,
-        "height": 200
+        "width": 222,
+        "height": 222
       },
       "weight": "200g",
-      "comments": [],
-      "id": "4a34"
+      "comments": []
     }
-  ],
-  "comments": []
+  ]
 }

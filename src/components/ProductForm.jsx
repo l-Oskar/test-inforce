@@ -57,7 +57,6 @@ const ProductForm = ({ product, onClose }) => {
     setIsSubmitting(true);
 
     try {
-      // normalize product data for both create and update
       const productData = {
         name: formData.name,
         imageUrl: formData.imageUrl,
@@ -108,7 +107,7 @@ const ProductForm = ({ product, onClose }) => {
         <div className="form-group">
           <label htmlFor="imageUrl">Image URL *</label>
           <input
-            type="url"
+            type="text"
             id="imageUrl"
             name="imageUrl"
             value={formData.imageUrl}
@@ -189,18 +188,20 @@ const ProductForm = ({ product, onClose }) => {
             type="button"
             onClick={onClose}
             className="btn btn-secondary"
-            disabled={isSubmitting}>
+            disabled={isSubmitting}
+          >
             Cancel
           </button>
           <button
             type="submit"
             className="btn btn-primary"
-            disabled={isSubmitting}>
+            disabled={isSubmitting}
+          >
             {isSubmitting
               ? "Saving..."
               : isEditing
-                ? "Update Product"
-                : "Add Product"}
+              ? "Update Product"
+              : "Add Product"}
           </button>
         </div>
       </form>

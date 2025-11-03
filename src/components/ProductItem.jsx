@@ -31,10 +31,16 @@ const ProductItem = ({ product, onDelete, onEdit }) => {
           <div className="product-actions">
             {!isProductPage ? (
               <>
-                <Link to={`product/${product.id}`}>Details</Link>
+                <Link
+                  className="btn btn-secondary btn-sm"
+                  to={`product/${product.id}`}
+                >
+                  Details
+                </Link>
                 <button
                   className="btn btn-danger btn-sm"
-                  onClick={() => onDelete(product.id, product.name)}>
+                  onClick={() => onDelete(product.id, product.name)}
+                >
                   Delete
                 </button>
               </>
@@ -42,7 +48,8 @@ const ProductItem = ({ product, onDelete, onEdit }) => {
               <>
                 <button
                   className="btn btn-secondary btn-sm"
-                  onClick={() => onEdit(product.id, product.name)}>
+                  onClick={() => onEdit(product.id, product.name)}
+                >
                   Edit
                 </button>
               </>

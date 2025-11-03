@@ -15,10 +15,9 @@ const ProductListPage = () => {
   const { showConfirmation, ConfirmationModal: DeleteConfirmationModal } =
     useConfirmationModal();
 
-  // ✅ Виправлено - тільки при монтажі компонента
   useEffect(() => {
     dispatch(fetchProducts());
-  }, [dispatch]); // ❌ Видалено products.length
+  }, [dispatch]);
 
   const sortedProducts = [...products].sort((a, b) => {
     if (sortBy === "name") {
@@ -36,7 +35,6 @@ const ProductListPage = () => {
       confirmText: "Delete",
       onConfirm: () => {
         dispatch(deleteProduct(productId));
-        // ✅ Продукти автоматично оновляться через Redux
       },
     });
   };
@@ -49,13 +47,15 @@ const ProductListPage = () => {
           <select
             value={sortBy}
             onChange={(e) => setSortBy(e.target.value)}
-            className="sort-select">
+            className="sort-select"
+          >
             <option value="name">Sort by Name</option>
             <option value="count">Sort by Count</option>
           </select>
           <button
             onClick={() => setIsAddModalOpen(true)}
-            className="btn btn-primary">
+            className="btn btn-primary"
+          >
             Add Product
           </button>
         </div>
